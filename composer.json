@@ -1,0 +1,9 @@
+{
+  "name": "shakewellagency/melbourne-cptui-extended",
+  "type": "wordpress-plugin",
+  "autoload": {
+    "classmap": [
+      "."
+    ]
+  }
+}
